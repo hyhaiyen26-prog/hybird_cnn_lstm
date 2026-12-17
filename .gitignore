@@ -1,0 +1,21 @@
+# Chặn thư mục chứa mẫu và mọi file thực thi/nén (tránh lỡ up mã độc)
+samples/
+*.exe
+*.dll
+*.zip
+*.7z
+
+# Chặn dữ liệu gốc quá nặng và log thô từ Cuckoo Sandbox
+security_train/
+data/
+*.csv
+*.pkl
+report.json
+raw_cuckoo_apis.json
+
+# Chặn các file tạm do Python/VS Code/Jupyter tự sinh khi chạy
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
